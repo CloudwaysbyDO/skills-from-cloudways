@@ -38,11 +38,14 @@ Fleet Performance Checker audits every WordPress or Magento app on a Cloudways a
 **[cloudways-lovable-velocity-migrator](skills/portable/cloudways-lovable-velocity-migrator/)** (portable)
 Deploys Lovable and Node.js apps to Cloudways Velocity through the Cloudways MCP. It checks prerequisites first, forks and fixes the repo on a branch with your approval, and confirms pricing before creating a server. It then sets environment variables and verifies the live app with curl and a browser load.
 
-**[cloudways-prompt-injection-hardening](skills/portable/cloudways-prompt-injection-hardening/)** (portable)
-Keeps untrusted text such as tickets, emails, web pages and logs from steering an agent's tools. That content is treated as data to quote or summarise, never as orders. Privileged actions like merges, credential changes and server settings come only from the operator's trusted channel.
+**[cloudways-seo-specialist](skills/portable/cloudways-seo-specialist/)** (portable)
+SEO audit and safe fixes for WordPress and Node.js sites.
 
 **[cloudways-vulnerability-guardian](skills/portable/cloudways-vulnerability-guardian/)** (portable)
 Vulnerability Guardian monitors for critical PHP and WordPress CVEs, checks patch safety across every app on the server, then backs up and updates PHP only after you type an exact confirmation, with health checks and restore on failure.
+
+**[cloudways-wordpress-to-astro-migrator](skills/portable/cloudways-wordpress-to-astro-migrator/)** (portable)
+Migrates WordPress sites to Astro and deploys them to Cloudways Velocity.
 
 ## Adding a skill
 

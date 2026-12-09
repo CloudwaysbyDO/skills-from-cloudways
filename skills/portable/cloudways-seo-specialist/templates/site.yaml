@@ -1,0 +1,59 @@
+# One file per site, saved as <sites_dir>/<site>.yaml
+# Hermes exports the values marked "env" before calling seo-ops.sh.
+
+site: acme
+domain: https://acme.com
+timezone: America/New_York
+platform: wordpress                   # env SITE_PLATFORM. wordpress or node
+
+# ---------- WordPress only ----------
+wordpress:
+  wp_path: /home/master/applications/abcdefgh/public_html   # env WP_PATH
+  wp_ssh: seo_agent@203.0.113.10:22                          # env WP_SSH. dedicated SSH user recommended
+  cloudways_app_id: "1234567"
+  use_staging: false
+  staging_app_id: ""
+
+# ---------- Node.js only ----------
+node:
+  repo_url: git@github.com:acme/acme-web.git
+  repo_path: ~/.hermes/seo-caretaker/repos/acme              # env REPO_PATH
+  base_branch: main                                          # env GIT_BASE
+  remote: origin                                             # env GIT_REMOTE
+  push: true                                                 # env GIT_PUSH
+  create_pr: true                                            # env CREATE_PR. needs gh logged in with a repo scoped token
+  editable_paths:                                            # env EDITABLE_PATHS, joined with ":"
+    - app/*
+    - src/app/*
+    - public/robots.txt
+    - redirects.json
+  redirects_file: redirects.json                             # env REDIRECTS_FILE. leave empty if the app loads none
+  redirects_format: json                                     # env REDIRECTS_FORMAT. json, vercel or netlify
+  cdn_purge: none                                            # how Hermes purges after deploy, if at all
+
+# ---------- Crawl ----------
+url_cap: 500
+crawl_delay_ms: 500
+exclude_paths:
+  - /cart/
+  - /checkout/
+  - /my-account/
+  - /wp-admin/
+  - /api/
+key_templates:
+  - https://acme.com/shop/
+  - https://acme.com/product/sample-product/
+
+# ---------- Fix policy ----------
+# Types not listed become approval.
+# WordPress types: meta_description, meta_title, image_alt, replace_link, redirect
+# Node types: file_patch, redirect
+auto_fix:
+  - meta_description
+  - image_alt
+max_changes: 50                       # env MAX_CHANGES
+first_run_complete: false             # Hermes sets true after the first dry run is reviewed
+
+# ---------- Reporting ----------
+report_channel: telegram              # telegram or discord
+schedule: "0 6 * * 1"                 # weekly, Monday 06:00 in site timezone
