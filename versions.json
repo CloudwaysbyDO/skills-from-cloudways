@@ -60,8 +60,25 @@
         "SKILL.md": "sha256:aa24c30ff7b7ce1fe0904889a1fa54f36a5eb4779790bfb34785e3891a2fb65b"
       },
       "path": "skills/portable/cloudways-prompt-injection-hardening",
+      "removed": true,
       "scope": "portable",
       "version": "1.0.0"
+    },
+    "cloudways-seo-specialist": {
+      "files": {
+        "README.md": "sha256:f17822d42c373ddf68b0b7e579a2ecefb6cfbd80ac3b0a00f03e8a9514c29dba",
+        "SKILL.md": "sha256:e1d490f1c36c56dbbaa0a2f96000d42105e5e2bcb0f6b58654ef08ff7cecc97c",
+        "references/audit-checklist.md": "sha256:ce8cd2997f1c2d14056061b8bd12e01a4bfd45de6fa585c6054b5a560050bd52",
+        "references/cloudways-provisioning.md": "sha256:f4b8b36deef6648a5d021396b6d81de8541d8d746865dbd1ea1f5d4276e720a7",
+        "references/fix-plan.md": "sha256:888aad69638334c1fb5d65b35a354e198f04b743e0274f701833e016dbd89e61",
+        "references/node-frameworks.md": "sha256:ad8a6ec3642d4ae252b8f4e3240f7db3d3a2525dd74d694b6a57dc074f2855be",
+        "scripts/seo-ops.sh": "sha256:d429ad22e5f54ff09b4558fb225af2442032d42de3f4ce13a54b9be302d0262d",
+        "templates/report.md": "sha256:a9143fd45a71e902fa5277204bdd3e04cc293485b846b79573c50d94f2c31a8c",
+        "templates/site.yaml": "sha256:28666dbaf5306e10748c982ba6e081ed8d1bd95b164f0161587bfc512dbbdc96"
+      },
+      "path": "skills/portable/cloudways-seo-specialist",
+      "scope": "portable",
+      "version": "2.1.0"
     },
     "cloudways-vulnerability-guardian": {
       "files": {
@@ -70,6 +87,26 @@
       "path": "skills/portable/cloudways-vulnerability-guardian",
       "scope": "portable",
       "version": "1.0.0"
+    },
+    "cloudways-wordpress-to-astro-migrator": {
+      "files": {
+        "README.md": "sha256:fc16b70fcc2e46078963c2cd804d7aa2c50344ec0828365cf81e353ffbb2ff58",
+        "SKILL.md": "sha256:129585ac4f2b77474c653c5e177cef5f6f11c67db7afb921688221f36098df3b",
+        "references/access-checklist.md": "sha256:7a9004dc96155e88c172e1fe6e97f353bfee6d5113c6703de050cff4e921948e",
+        "references/astro-structure.md": "sha256:ec3cde7018df0332396222d9f5f29fe80b72ee59b65b2910aaee43448a46ae3f",
+        "references/comparison-sheet.md": "sha256:99e1498ac63e1cb7f1ecd061447dccff28505fface5521078697f044300e5255",
+        "references/runtime-compat.md": "sha256:6472ccbc8f2822355f52c18800d0f3384311475ce0907aa134f4af4dc79f9304",
+        "references/velocity-deploy.md": "sha256:727472c5b5ba5647b80125fe158f90fd3c90aec1360325291ffe8e3b743a5151",
+        "references/wvc-builder-sites.md": "sha256:7872916c802e079065032fb02b4332b256ab1d7928febfd89a6d7b8136f91c5d",
+        "scripts/build-templates.py": "sha256:44531d4ee832753040de3f406bd6049e7f35f00a5d0d00f09e1b5e8678c02483",
+        "scripts/mock-wp-server.mjs": "sha256:1d6ce67c659d020f947e504b702c071797506f8794315f0b6f1e4747132870b7",
+        "scripts/parity-check.mjs": "sha256:4d5e89c8bcf55e6c6071ec2c4751f21a65caf7715a650dccd8aa8890d9c5389b",
+        "scripts/sftp-access.sh": "sha256:2b8e0703695bbc496d1fc863cd57e137afdddc3da2fe39a36ee29ce74b11d299",
+        "scripts/wp-export.mjs": "sha256:ecaf33416b64a492e4c090e0c0f85b7281cb8b2a661b36172e9dc9bf5c77e92a"
+      },
+      "path": "skills/portable/cloudways-wordpress-to-astro-migrator",
+      "scope": "portable",
+      "version": "0.6.0"
     }
   }
 }
